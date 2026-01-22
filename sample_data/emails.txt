@@ -1,0 +1,8 @@
+Contact us at support@example.com or sales@example.com for more information.
+You can also reach out to admin@company.com.
+For technical issues, email tech@example.com.
+Our team includes john.doe@example.com, jane.smith@company.com, and bob@example.com.
+Visit our website or contact info@example.com.
+Duplicate email: support@example.com appears again.
+Another contact: support@example.com.
+

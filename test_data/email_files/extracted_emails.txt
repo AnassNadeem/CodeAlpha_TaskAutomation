@@ -1,0 +1,11 @@
+ceo@company.com
+contact@example.org
+cto@company.com
+help@company.com
+hr@company.com
+john.doe@company.com
+marketing@company.com
+pr@company.com
+sales@company.com
+support@company.com
+tech@company.com

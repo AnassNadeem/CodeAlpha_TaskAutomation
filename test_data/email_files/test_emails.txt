@@ -1,0 +1,12 @@
+Contact information for our team:
+Primary contact: john.doe@company.com
+Support: support@company.com and help@company.com
+Sales inquiries: sales@company.com
+Technical issues: tech@company.com
+Management: ceo@company.com, cto@company.com
+HR department: hr@company.com
+Marketing: marketing@company.com, pr@company.com
+Duplicate email: support@company.com
+Another duplicate: john.doe@company.com
+Random text with email at the end: contact@example.org
+
